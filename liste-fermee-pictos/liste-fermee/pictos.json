@@ -1,0 +1,1837 @@
+{
+ "_licence": "Pictogrammes sous CC BY-SA 4.0 : Mulberry Symbols © Steve Lee — CC BY-SA 4.0 — https://mulberrysymbols.org ; OpenMoji — CC BY-SA 4.0 — https://openmoji.org",
+ "_note": "Liste fermée : le LLM ne peut proposer que ces identifiants. À relire par un·e orthophoniste.",
+ "pictos": {
+  "oui": {
+   "label": "oui",
+   "categorie": "conversation",
+   "mots": [
+    "oui",
+    "d'accord",
+    "exact",
+    "tout à fait"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "correct.svg"
+  },
+  "non": {
+   "label": "non",
+   "categorie": "conversation",
+   "mots": [
+    "non",
+    "pas du tout"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mistake_no_wrong.svg"
+  },
+  "bonjour": {
+   "label": "bonjour",
+   "categorie": "conversation",
+   "mots": [
+    "bonjour",
+    "bonsoir",
+    "allô"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "hello.svg"
+  },
+  "au_revoir": {
+   "label": "au revoir",
+   "categorie": "conversation",
+   "mots": [
+    "au revoir",
+    "bonne journée",
+    "bonne soirée"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F44B.svg"
+  },
+  "merci": {
+   "label": "merci",
+   "categorie": "conversation",
+   "mots": [
+    "merci",
+    "s'il vous plaît"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F64F.svg"
+  },
+  "ca_marche": {
+   "label": "c'est bon",
+   "categorie": "conversation",
+   "mots": [
+    "ça marche",
+    "c'est bon",
+    "parfait",
+    "très bien"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F44D.svg"
+  },
+  "pas_compris": {
+   "label": "je ne comprends pas",
+   "categorie": "conversation",
+   "mots": [
+    "comprends pas",
+    "pas compris"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "confused_lady.svg"
+  },
+  "ne_sais_pas": {
+   "label": "je ne sais pas",
+   "categorie": "conversation",
+   "mots": [
+    "sais pas",
+    "aucune idée"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "confused_man.svg"
+  },
+  "repeter": {
+   "label": "répétez",
+   "categorie": "conversation",
+   "mots": [
+    "répéter",
+    "redire",
+    "encore une fois"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F501.svg"
+  },
+  "attendre": {
+   "label": "attendez",
+   "categorie": "conversation",
+   "mots": [
+    "attendre",
+    "patienter",
+    "un instant"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "wait_,_to.svg"
+  },
+  "lentement": {
+   "label": "plus lentement",
+   "categorie": "conversation",
+   "mots": [
+    "lentement",
+    "doucement",
+    "moins vite"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "snail.svg"
+  },
+  "autre_chose": {
+   "label": "autre chose",
+   "categorie": "conversation",
+   "mots": [
+    "autre chose",
+    "aucune ne convient"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F937.svg"
+  },
+  "aide": {
+   "label": "aidez-moi",
+   "categorie": "conversation",
+   "mots": [
+    "aide",
+    "aider",
+    "besoin d'aide"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "help_,_to.svg"
+  },
+  "stop": {
+   "label": "stop",
+   "categorie": "conversation",
+   "mots": [
+    "stop",
+    "arrêtez"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F6D1.svg"
+  },
+  "probleme": {
+   "label": "problème",
+   "categorie": "conversation",
+   "mots": [
+    "problème",
+    "souci",
+    "panne",
+    "incident"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "26A0.svg"
+  },
+  "mes_infos": {
+   "label": "mes informations",
+   "categorie": "conversation",
+   "mots": [
+    "numéro client",
+    "identifiant",
+    "nom",
+    "adresse",
+    "identité"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1FAAA.svg"
+  },
+  "secret": {
+   "label": "je ne peux pas donner ça",
+   "categorie": "conversation",
+   "mots": [
+    "mot de passe",
+    "code",
+    "rib",
+    "carte bancaire",
+    "confidentiel"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F512.svg"
+  },
+  "aide_communication": {
+   "label": "aide à la communication",
+   "categorie": "conversation",
+   "mots": [
+    "assistant",
+    "application",
+    "images"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "communication_aid.svg"
+  },
+  "ne_parle_pas": {
+   "label": "je ne peux pas parler",
+   "categorie": "conversation",
+   "mots": [
+    "parler",
+    "aphasie"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "non_speaking.svg"
+  },
+  "parler": {
+   "label": "parler",
+   "categorie": "action",
+   "mots": [
+    "parler",
+    "dire"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "talk_1_,_to.svg"
+  },
+  "ecouter": {
+   "label": "écouter",
+   "categorie": "action",
+   "mots": [
+    "écouter",
+    "entendre"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "hear_,_to.svg"
+  },
+  "demander": {
+   "label": "demander",
+   "categorie": "action",
+   "mots": [
+    "demander",
+    "question"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "ask_,_to.svg"
+  },
+  "repondre": {
+   "label": "répondre",
+   "categorie": "action",
+   "mots": [
+    "répondre",
+    "réponse"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "answer.svg"
+  },
+  "vouloir": {
+   "label": "vouloir",
+   "categorie": "action",
+   "mots": [
+    "vouloir",
+    "voudrais",
+    "souhaiter"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "want_,_to.svg"
+  },
+  "penser": {
+   "label": "penser",
+   "categorie": "action",
+   "mots": [
+    "penser",
+    "croire"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "think_,_to.svg"
+  },
+  "regarder": {
+   "label": "regarder, vérifier",
+   "categorie": "action",
+   "mots": [
+    "regarder",
+    "vérifier",
+    "voir"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "look_,_to.svg"
+  },
+  "montrer": {
+   "label": "montrer, expliquer",
+   "categorie": "action",
+   "mots": [
+    "montrer",
+    "expliquer"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "show_me_,_to.svg"
+  },
+  "ecrire": {
+   "label": "écrire",
+   "categorie": "action",
+   "mots": [
+    "écrire",
+    "noter"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "write_,_to.svg"
+  },
+  "lire": {
+   "label": "lire",
+   "categorie": "action",
+   "mots": [
+    "lire"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "read_,_to.svg"
+  },
+  "signer": {
+   "label": "signer",
+   "categorie": "action",
+   "mots": [
+    "signer",
+    "signature"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "sign_,_to.svg"
+  },
+  "envoyer": {
+   "label": "envoyer",
+   "categorie": "action",
+   "mots": [
+    "envoyer",
+    "transmettre"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "email_send_,_to.svg"
+  },
+  "recevoir": {
+   "label": "recevoir",
+   "categorie": "action",
+   "mots": [
+    "recevoir",
+    "reçu"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "receive_,_to.svg"
+  },
+  "donner": {
+   "label": "donner",
+   "categorie": "action",
+   "mots": [
+    "donner",
+    "fournir"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "give_,_to.svg"
+  },
+  "prendre": {
+   "label": "prendre",
+   "categorie": "action",
+   "mots": [
+    "prendre",
+    "récupérer"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "take_,_to.svg"
+  },
+  "venir": {
+   "label": "venir",
+   "categorie": "action",
+   "mots": [
+    "venir",
+    "passer chez vous",
+    "se déplacer"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "come_,_to.svg"
+  },
+  "aller": {
+   "label": "aller",
+   "categorie": "action",
+   "mots": [
+    "aller",
+    "se rendre"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "go_,_to.svg"
+  },
+  "visiter": {
+   "label": "rendre visite",
+   "categorie": "action",
+   "mots": [
+    "visite",
+    "intervention"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "visit_,_to.svg"
+  },
+  "trouver": {
+   "label": "trouver",
+   "categorie": "action",
+   "mots": [
+    "trouver",
+    "retrouver"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "find_,_to.svg"
+  },
+  "perdu": {
+   "label": "perdu",
+   "categorie": "action",
+   "mots": [
+    "perdu",
+    "égaré"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "lost.svg"
+  },
+  "changer": {
+   "label": "changer",
+   "categorie": "action",
+   "mots": [
+    "changer",
+    "modifier",
+    "remplacer",
+    "échanger"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "change_,_to.svg"
+  },
+  "commencer": {
+   "label": "commencer",
+   "categorie": "action",
+   "mots": [
+    "commencer",
+    "début",
+    "démarrer"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "begin_start.svg"
+  },
+  "finir": {
+   "label": "finir",
+   "categorie": "action",
+   "mots": [
+    "finir",
+    "terminer",
+    "fin"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "finish.svg"
+  },
+  "ouvrir": {
+   "label": "ouvrir",
+   "categorie": "action",
+   "mots": [
+    "ouvrir"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "open_,_to.svg"
+  },
+  "fermer": {
+   "label": "fermer",
+   "categorie": "action",
+   "mots": [
+    "fermer"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "close_,_to.svg"
+  },
+  "allumer": {
+   "label": "allumer",
+   "categorie": "action",
+   "mots": [
+    "allumer",
+    "mettre en marche"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "turn_on_,_to.svg"
+  },
+  "eteindre": {
+   "label": "éteindre",
+   "categorie": "action",
+   "mots": [
+    "éteindre",
+    "redémarrer",
+    "débrancher"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "turn_off_,_to.svg"
+  },
+  "reparer": {
+   "label": "réparer",
+   "categorie": "action",
+   "mots": [
+    "réparer",
+    "dépanner",
+    "réparation"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mend.svg"
+  },
+  "travailler": {
+   "label": "travailler",
+   "categorie": "action",
+   "mots": [
+    "travail",
+    "fonctionner",
+    "marcher"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "work_,_to.svg"
+  },
+  "appeler": {
+   "label": "appeler",
+   "categorie": "action",
+   "mots": [
+    "appeler",
+    "rappeler",
+    "téléphoner"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "telephone_2_,_to.svg"
+  },
+  "envoyer_sms": {
+   "label": "envoyer un SMS",
+   "categorie": "action",
+   "mots": [
+    "sms",
+    "texto",
+    "message"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "text_mobile_message_,_to.svg"
+  },
+  "brancher": {
+   "label": "brancher",
+   "categorie": "action",
+   "mots": [
+    "brancher",
+    "rebrancher",
+    "prise"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "plug_2.svg"
+  },
+  "acheter": {
+   "label": "acheter",
+   "categorie": "action",
+   "mots": [
+    "acheter",
+    "commander",
+    "achat"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F6D2.svg"
+  },
+  "communiquer": {
+   "label": "communiquer",
+   "categorie": "action",
+   "mots": [
+    "communiquer"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "communicate_,_to.svg"
+  },
+  "tourner": {
+   "label": "tourner",
+   "categorie": "action",
+   "mots": [
+    "tourner",
+    "retourner"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "turn_,_to.svg"
+  },
+  "moi_femme": {
+   "label": "moi (femme)",
+   "categorie": "personne",
+   "mots": [
+    "moi",
+    "je",
+    "madame"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "lady_-_face.svg"
+  },
+  "moi_homme": {
+   "label": "moi (homme)",
+   "categorie": "personne",
+   "mots": [
+    "moi",
+    "je",
+    "monsieur"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "man_-_face.svg"
+  },
+  "vous": {
+   "label": "vous",
+   "categorie": "personne",
+   "mots": [
+    "vous",
+    "votre"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F449.svg"
+  },
+  "conseiller": {
+   "label": "conseiller",
+   "categorie": "personne",
+   "mots": [
+    "conseiller",
+    "service client",
+    "agent"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "secretary_1a.svg"
+  },
+  "technicien": {
+   "label": "technicien",
+   "categorie": "personne",
+   "mots": [
+    "technicien",
+    "technique"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "IT_assistant_1a.svg"
+  },
+  "livreur": {
+   "label": "livreur, facteur",
+   "categorie": "personne",
+   "mots": [
+    "livreur",
+    "livraison",
+    "colis",
+    "facteur"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "delivery_person_1a.svg"
+  },
+  "famille": {
+   "label": "famille",
+   "categorie": "personne",
+   "mots": [
+    "famille",
+    "proche"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "family.svg"
+  },
+  "fils": {
+   "label": "fils",
+   "categorie": "personne",
+   "mots": [
+    "fils"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "son.svg"
+  },
+  "fille": {
+   "label": "fille",
+   "categorie": "personne",
+   "mots": [
+    "fille"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "daughter.svg"
+  },
+  "personne_agee": {
+   "label": "personne âgée",
+   "categorie": "personne",
+   "mots": [
+    "âgé",
+    "retraité"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "old_person_1.svg"
+  },
+  "content": {
+   "label": "content",
+   "categorie": "emotion",
+   "mots": [
+    "content",
+    "satisfait",
+    "heureux"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "happy_lady.svg"
+  },
+  "triste": {
+   "label": "triste",
+   "categorie": "emotion",
+   "mots": [
+    "triste",
+    "déçu"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "sad_lady.svg"
+  },
+  "en_colere": {
+   "label": "en colère",
+   "categorie": "emotion",
+   "mots": [
+    "colère",
+    "énervé",
+    "mécontent"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "angry_lady.svg"
+  },
+  "inquiet": {
+   "label": "inquiet",
+   "categorie": "emotion",
+   "mots": [
+    "inquiet",
+    "stressé"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "worried_lady.svg"
+  },
+  "fatigue": {
+   "label": "fatigué",
+   "categorie": "emotion",
+   "mots": [
+    "fatigué"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F971.svg"
+  },
+  "malade": {
+   "label": "malade",
+   "categorie": "emotion",
+   "mots": [
+    "malade",
+    "santé"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F912.svg"
+  },
+  "portable": {
+   "label": "téléphone portable",
+   "categorie": "telecom",
+   "mots": [
+    "portable",
+    "mobile",
+    "smartphone",
+    "téléphone"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone.svg"
+  },
+  "fixe": {
+   "label": "téléphone fixe",
+   "categorie": "telecom",
+   "mots": [
+    "fixe",
+    "ligne fixe",
+    "combiné"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "telephone_handset.svg"
+  },
+  "numero": {
+   "label": "numéro de téléphone",
+   "categorie": "telecom",
+   "mots": [
+    "numéro",
+    "numéro de téléphone"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone_number.svg"
+  },
+  "sms": {
+   "label": "SMS",
+   "categorie": "telecom",
+   "mots": [
+    "sms",
+    "texto"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone_text_message.svg"
+  },
+  "sonnerie": {
+   "label": "sonnerie",
+   "categorie": "telecom",
+   "mots": [
+    "sonnerie",
+    "sonne"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone_ring_tone.svg"
+  },
+  "silencieux": {
+   "label": "mode silencieux",
+   "categorie": "telecom",
+   "mots": [
+    "silencieux",
+    "son coupé"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone_silent.svg"
+  },
+  "pas_de_telephone": {
+   "label": "téléphone ne marche pas",
+   "categorie": "telecom",
+   "mots": [
+    "bloqué",
+    "hors service"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone_no.svg"
+  },
+  "photo": {
+   "label": "photo",
+   "categorie": "telecom",
+   "mots": [
+    "photo",
+    "appareil photo"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mobile_phone_camera.svg"
+  },
+  "carte_sim": {
+   "label": "carte SIM",
+   "categorie": "telecom",
+   "mots": [
+    "sim",
+    "carte sim",
+    "puce"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "memory_card.svg"
+  },
+  "reseau": {
+   "label": "réseau, signal",
+   "categorie": "telecom",
+   "mots": [
+    "réseau",
+    "signal",
+    "4g",
+    "5g",
+    "barres"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4F6.svg"
+  },
+  "wifi": {
+   "label": "wifi",
+   "categorie": "telecom",
+   "mots": [
+    "wifi",
+    "wi-fi",
+    "sans fil"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F6DC.svg"
+  },
+  "internet": {
+   "label": "internet",
+   "categorie": "telecom",
+   "mots": [
+    "internet",
+    "connexion",
+    "fibre",
+    "adsl"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "internet.svg"
+  },
+  "ordinateur": {
+   "label": "ordinateur",
+   "categorie": "telecom",
+   "mots": [
+    "ordinateur",
+    "pc"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "computer_1.svg"
+  },
+  "email": {
+   "label": "e-mail",
+   "categorie": "telecom",
+   "mots": [
+    "mail",
+    "e-mail",
+    "courriel"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "email.svg"
+  },
+  "piece_jointe": {
+   "label": "pièce jointe",
+   "categorie": "telecom",
+   "mots": [
+    "pièce jointe"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "email_attachment.svg"
+  },
+  "boite_reception": {
+   "label": "boîte de réception",
+   "categorie": "telecom",
+   "mots": [
+    "boîte de réception",
+    "messagerie"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "inbox.svg"
+  },
+  "site_web": {
+   "label": "site internet, espace client",
+   "categorie": "telecom",
+   "mots": [
+    "site",
+    "espace client",
+    "application"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "homepage.svg"
+  },
+  "electricite": {
+   "label": "courant électrique",
+   "categorie": "telecom",
+   "mots": [
+    "électricité",
+    "courant",
+    "coupure de courant"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "connection.svg"
+  },
+  "cable": {
+   "label": "câble",
+   "categorie": "telecom",
+   "mots": [
+    "câble",
+    "fil"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "computer_cable.svg"
+  },
+  "prise_murale": {
+   "label": "prise électrique",
+   "categorie": "telecom",
+   "mots": [
+    "prise",
+    "secteur"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "mains_socket.svg"
+  },
+  "rallonge": {
+   "label": "rallonge, multiprise",
+   "categorie": "telecom",
+   "mots": [
+    "rallonge",
+    "multiprise"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "extension_lead.svg"
+  },
+  "chargeur": {
+   "label": "chargeur",
+   "categorie": "telecom",
+   "mots": [
+    "chargeur",
+    "charger"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "charger_electric.svg"
+  },
+  "batterie": {
+   "label": "batterie",
+   "categorie": "telecom",
+   "mots": [
+    "batterie",
+    "pile"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "battery_1.svg"
+  },
+  "interrupteur": {
+   "label": "bouton marche-arrêt",
+   "categorie": "telecom",
+   "mots": [
+    "bouton",
+    "interrupteur",
+    "marche",
+    "arrêt"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "power_switch.svg"
+  },
+  "box": {
+   "label": "box internet (à valider)",
+   "categorie": "telecom",
+   "mots": [
+    "box",
+    "routeur",
+    "modem",
+    "livebox",
+    "freebox"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "wire_break.svg"
+  },
+  "parabole": {
+   "label": "antenne, parabole",
+   "categorie": "telecom",
+   "mots": [
+    "antenne",
+    "parabole",
+    "satellite"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4E1.svg"
+  },
+  "antenne_tv": {
+   "label": "antenne intérieure",
+   "categorie": "telecom",
+   "mots": [
+    "antenne intérieure"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "aerial_indoor.svg"
+  },
+  "mot_de_passe": {
+   "label": "mot de passe, code",
+   "categorie": "telecom",
+   "mots": [
+    "mot de passe",
+    "code wifi",
+    "clé"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F511.svg"
+  },
+  "technologie": {
+   "label": "appareils",
+   "categorie": "telecom",
+   "mots": [
+    "appareil",
+    "équipement",
+    "matériel"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "technology.svg"
+  },
+  "telephone_texte": {
+   "label": "téléphone texte",
+   "categorie": "telecom",
+   "mots": [
+    "relais",
+    "malentendant"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "text_phone.svg"
+  },
+  "television": {
+   "label": "télévision",
+   "categorie": "tv",
+   "mots": [
+    "télé",
+    "télévision",
+    "tv"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "flatscreen_tv.svg"
+  },
+  "telecommande": {
+   "label": "télécommande",
+   "categorie": "tv",
+   "mots": [
+    "télécommande"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "remote_control.svg"
+  },
+  "chaine": {
+   "label": "chaîne",
+   "categorie": "tv",
+   "mots": [
+    "chaîne",
+    "programme"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "change_tv_channel_,_to.svg"
+  },
+  "allumer_tv": {
+   "label": "allumer la télé",
+   "categorie": "tv",
+   "mots": [
+    "allumer la télé"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "switch_on_television_,_to.svg"
+  },
+  "decodeur": {
+   "label": "décodeur, TV par câble",
+   "categorie": "tv",
+   "mots": [
+    "décodeur",
+    "box tv"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "cable_tv.svg"
+  },
+  "ecran": {
+   "label": "écran",
+   "categorie": "tv",
+   "mots": [
+    "écran",
+    "noir",
+    "image"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "computer_monitor.svg"
+  },
+  "son": {
+   "label": "son, haut-parleur",
+   "categorie": "tv",
+   "mots": [
+    "son",
+    "volume",
+    "haut-parleur"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "computer_speaker.svg"
+  },
+  "facture": {
+   "label": "facture",
+   "categorie": "argent",
+   "mots": [
+    "facture",
+    "relevé",
+    "montant"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F9FE.svg"
+  },
+  "euro": {
+   "label": "euros",
+   "categorie": "argent",
+   "mots": [
+    "euro",
+    "euros",
+    "€",
+    "prix"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4B6.svg"
+  },
+  "argent": {
+   "label": "argent",
+   "categorie": "argent",
+   "mots": [
+    "argent",
+    "payer",
+    "paiement"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "money.svg"
+  },
+  "carte_bancaire": {
+   "label": "carte bancaire",
+   "categorie": "argent",
+   "mots": [
+    "carte bancaire",
+    "carte bleue",
+    "cb"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4B3.svg"
+  },
+  "banque": {
+   "label": "banque",
+   "categorie": "argent",
+   "mots": [
+    "banque",
+    "prélèvement",
+    "virement"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "bank.svg"
+  },
+  "distributeur": {
+   "label": "distributeur",
+   "categorie": "argent",
+   "mots": [
+    "distributeur",
+    "retrait"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "cash_point.svg"
+  },
+  "terminal": {
+   "label": "terminal de paiement",
+   "categorie": "argent",
+   "mots": [
+    "terminal",
+    "paiement par carte"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "chip_and_pin_device.svg"
+  },
+  "cheque": {
+   "label": "chèque",
+   "categorie": "argent",
+   "mots": [
+    "chèque"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "cheque_book.svg"
+  },
+  "porte_monnaie": {
+   "label": "porte-monnaie",
+   "categorie": "argent",
+   "mots": [
+    "porte-monnaie",
+    "portefeuille"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "purse.svg"
+  },
+  "plus_cher": {
+   "label": "plus cher, augmentation",
+   "categorie": "argent",
+   "mots": [
+    "cher",
+    "augmentation",
+    "hausse",
+    "hors forfait"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4C8.svg"
+  },
+  "contrat": {
+   "label": "contrat, forfait",
+   "categorie": "argent",
+   "mots": [
+    "contrat",
+    "forfait",
+    "abonnement",
+    "offre"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4DD.svg"
+  },
+  "courrier": {
+   "label": "courrier",
+   "categorie": "argent",
+   "mots": [
+    "courrier",
+    "lettre"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "letter.svg"
+  },
+  "enveloppe": {
+   "label": "enveloppe",
+   "categorie": "argent",
+   "mots": [
+    "enveloppe",
+    "envoi postal"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "envelope.svg"
+  },
+  "aujourdhui": {
+   "label": "aujourd'hui",
+   "categorie": "temps",
+   "mots": [
+    "aujourd'hui",
+    "ce jour"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "today.svg"
+  },
+  "demain": {
+   "label": "demain",
+   "categorie": "temps",
+   "mots": [
+    "demain"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "tomorrow.svg"
+  },
+  "hier": {
+   "label": "hier",
+   "categorie": "temps",
+   "mots": [
+    "hier",
+    "depuis hier"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "yesterday.svg"
+  },
+  "maintenant": {
+   "label": "maintenant",
+   "categorie": "temps",
+   "mots": [
+    "maintenant",
+    "tout de suite"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "now.svg"
+  },
+  "plus_tard": {
+   "label": "plus tard",
+   "categorie": "temps",
+   "mots": [
+    "plus tard",
+    "ultérieurement"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "future.svg"
+  },
+  "matin": {
+   "label": "matin",
+   "categorie": "temps",
+   "mots": [
+    "matin",
+    "matinée"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "morning.svg"
+  },
+  "apres_midi": {
+   "label": "après-midi",
+   "categorie": "temps",
+   "mots": [
+    "après-midi"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "afternoon.svg"
+  },
+  "soir": {
+   "label": "soir",
+   "categorie": "temps",
+   "mots": [
+    "soir",
+    "soirée"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F306.svg"
+  },
+  "nuit": {
+   "label": "nuit",
+   "categorie": "temps",
+   "mots": [
+    "nuit"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "night.svg"
+  },
+  "jour": {
+   "label": "jour",
+   "categorie": "temps",
+   "mots": [
+    "jour",
+    "journée",
+    "lundi",
+    "mardi",
+    "mercredi",
+    "jeudi",
+    "vendredi",
+    "samedi",
+    "dimanche"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "day.svg"
+  },
+  "semaine": {
+   "label": "semaine",
+   "categorie": "temps",
+   "mots": [
+    "semaine",
+    "cette semaine"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "week.svg"
+  },
+  "weekend": {
+   "label": "week-end",
+   "categorie": "temps",
+   "mots": [
+    "week-end",
+    "samedi",
+    "dimanche"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "weekend.svg"
+  },
+  "semaine_prochaine": {
+   "label": "semaine prochaine",
+   "categorie": "temps",
+   "mots": [
+    "semaine prochaine"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "next_week.svg"
+  },
+  "calendrier": {
+   "label": "date",
+   "categorie": "temps",
+   "mots": [
+    "date",
+    "quand",
+    "depuis quand"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "calendar.svg"
+  },
+  "mois": {
+   "label": "mois",
+   "categorie": "temps",
+   "mots": [
+    "mois"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "calendar_month.svg"
+  },
+  "rendez_vous": {
+   "label": "rendez-vous",
+   "categorie": "temps",
+   "mots": [
+    "rendez-vous",
+    "créneau",
+    "disponibilité"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F4C5.svg"
+  },
+  "heure": {
+   "label": "une heure",
+   "categorie": "temps",
+   "mots": [
+    "heure",
+    "heures"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "one_hour.svg"
+  },
+  "minute": {
+   "label": "minute",
+   "categorie": "temps",
+   "mots": [
+    "minute",
+    "minutes"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "minute.svg"
+  },
+  "horloge": {
+   "label": "heure, horaire",
+   "categorie": "temps",
+   "mots": [
+    "horaire",
+    "à quelle heure"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "clock.svg"
+  },
+  "avant": {
+   "label": "avant",
+   "categorie": "temps",
+   "mots": [
+    "avant"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "before.svg"
+  },
+  "apres": {
+   "label": "après",
+   "categorie": "temps",
+   "mots": [
+    "après",
+    "ensuite"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "after.svg"
+  },
+  "voyant_rouge": {
+   "label": "rouge",
+   "categorie": "etat",
+   "mots": [
+    "rouge"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F534.svg"
+  },
+  "voyant_vert": {
+   "label": "vert",
+   "categorie": "etat",
+   "mots": [
+    "vert"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F7E2.svg"
+  },
+  "voyant_orange": {
+   "label": "orange",
+   "categorie": "etat",
+   "mots": [
+    "orange",
+    "clignote"
+   ],
+   "source": "openmoji",
+   "fichier_origine": "1F7E0.svg"
+  },
+  "casse": {
+   "label": "cassé",
+   "categorie": "etat",
+   "mots": [
+    "cassé",
+    "abîmé",
+    "endommagé"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "broken.svg"
+  },
+  "ouvert": {
+   "label": "ouvert",
+   "categorie": "etat",
+   "mots": [
+    "ouvert"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "open.svg"
+  },
+  "ferme": {
+   "label": "fermé",
+   "categorie": "etat",
+   "mots": [
+    "fermé"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "closed.svg"
+  },
+  "vide": {
+   "label": "vide",
+   "categorie": "etat",
+   "mots": [
+    "vide",
+    "plus de crédit"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "empty.svg"
+  },
+  "plein": {
+   "label": "plein",
+   "categorie": "etat",
+   "mots": [
+    "plein",
+    "saturé"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "full.svg"
+  },
+  "rapide": {
+   "label": "rapide",
+   "categorie": "etat",
+   "mots": [
+    "rapide",
+    "vite"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "fast_2.svg"
+  },
+  "bien": {
+   "label": "bien",
+   "categorie": "etat",
+   "mots": [
+    "bien",
+    "bon"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "good.svg"
+  },
+  "mal": {
+   "label": "mauvais",
+   "categorie": "etat",
+   "mots": [
+    "mauvais",
+    "mal"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "bad.svg"
+  },
+  "plus": {
+   "label": "plus",
+   "categorie": "etat",
+   "mots": [
+    "plus",
+    "davantage"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "more.svg"
+  },
+  "assez": {
+   "label": "assez",
+   "categorie": "etat",
+   "mots": [
+    "assez",
+    "suffisant"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "enough.svg"
+  },
+  "tout": {
+   "label": "tout, chaque",
+   "categorie": "etat",
+   "mots": [
+    "tout",
+    "chaque",
+    "tous"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "every.svg"
+  },
+  "quelques": {
+   "label": "quelques",
+   "categorie": "etat",
+   "mots": [
+    "quelques",
+    "certains"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "some.svg"
+  },
+  "pareil": {
+   "label": "pareil",
+   "categorie": "etat",
+   "mots": [
+    "pareil",
+    "même"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "same.svg"
+  },
+  "maison": {
+   "label": "maison, domicile",
+   "categorie": "etat",
+   "mots": [
+    "maison",
+    "domicile",
+    "chez moi"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "house.svg"
+  },
+  "boutique": {
+   "label": "boutique",
+   "categorie": "etat",
+   "mots": [
+    "boutique",
+    "magasin",
+    "agence"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "shop.svg"
+  },
+  "quoi": {
+   "label": "quoi ?",
+   "categorie": "question",
+   "mots": [
+    "quoi",
+    "quel",
+    "quelle"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "what.svg"
+  },
+  "ou": {
+   "label": "où ?",
+   "categorie": "question",
+   "mots": [
+    "où"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "where.svg"
+  },
+  "quand": {
+   "label": "quand ?",
+   "categorie": "question",
+   "mots": [
+    "quand"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "when.svg"
+  },
+  "qui": {
+   "label": "qui ?",
+   "categorie": "question",
+   "mots": [
+    "qui"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "who.svg"
+  },
+  "pourquoi": {
+   "label": "pourquoi ?",
+   "categorie": "question",
+   "mots": [
+    "pourquoi"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "why.svg"
+  },
+  "comment": {
+   "label": "comment ?",
+   "categorie": "question",
+   "mots": [
+    "comment"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "how.svg"
+  },
+  "combien": {
+   "label": "combien ?",
+   "categorie": "question",
+   "mots": [
+    "combien"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "how_many.svg"
+  },
+  "n0": {
+   "label": "zéro",
+   "categorie": "nombre",
+   "mots": [
+    "zéro",
+    "0"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "Zero.svg"
+  },
+  "n1": {
+   "label": "un",
+   "categorie": "nombre",
+   "mots": [
+    "un",
+    "1"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "one.svg"
+  },
+  "n2": {
+   "label": "deux",
+   "categorie": "nombre",
+   "mots": [
+    "deux",
+    "2"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "two.svg"
+  },
+  "n3": {
+   "label": "trois",
+   "categorie": "nombre",
+   "mots": [
+    "trois",
+    "3"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "three.svg"
+  },
+  "n4": {
+   "label": "quatre",
+   "categorie": "nombre",
+   "mots": [
+    "quatre",
+    "4"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "four.svg"
+  },
+  "n5": {
+   "label": "cinq",
+   "categorie": "nombre",
+   "mots": [
+    "cinq",
+    "5"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "five.svg"
+  },
+  "n6": {
+   "label": "six",
+   "categorie": "nombre",
+   "mots": [
+    "six",
+    "6"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "six.svg"
+  },
+  "n7": {
+   "label": "sept",
+   "categorie": "nombre",
+   "mots": [
+    "sept",
+    "7"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "seven.svg"
+  },
+  "n8": {
+   "label": "huit",
+   "categorie": "nombre",
+   "mots": [
+    "huit",
+    "8"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "eight.svg"
+  },
+  "n9": {
+   "label": "neuf",
+   "categorie": "nombre",
+   "mots": [
+    "neuf",
+    "9"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "nine.svg"
+  },
+  "n10": {
+   "label": "dix",
+   "categorie": "nombre",
+   "mots": [
+    "dix",
+    "10"
+   ],
+   "source": "mulberry",
+   "fichier_origine": "ten.svg"
+  }
+ }
+}

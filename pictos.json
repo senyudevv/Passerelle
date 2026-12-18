@@ -1,0 +1,887 @@
+[
+  {
+    "id": "oui",
+    "mot": "oui",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/oui.svg"
+  },
+  {
+    "id": "non",
+    "mot": "non",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/non.svg"
+  },
+  {
+    "id": "bonjour",
+    "mot": "bonjour",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/bonjour.svg"
+  },
+  {
+    "id": "au_revoir",
+    "mot": "au revoir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/au_revoir.svg"
+  },
+  {
+    "id": "merci",
+    "mot": "merci",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/merci.svg"
+  },
+  {
+    "id": "ca_marche",
+    "mot": "c'est bon",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ca_marche.svg"
+  },
+  {
+    "id": "pas_compris",
+    "mot": "je ne comprends pas",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/pas_compris.svg"
+  },
+  {
+    "id": "ne_sais_pas",
+    "mot": "je ne sais pas",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ne_sais_pas.svg"
+  },
+  {
+    "id": "repeter",
+    "mot": "répétez",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/repeter.svg"
+  },
+  {
+    "id": "attendre",
+    "mot": "attendez",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/attendre.svg"
+  },
+  {
+    "id": "lentement",
+    "mot": "plus lentement",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/lentement.svg"
+  },
+  {
+    "id": "autre_chose",
+    "mot": "autre chose",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/autre_chose.svg"
+  },
+  {
+    "id": "aide",
+    "mot": "aidez-moi",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/aide.svg"
+  },
+  {
+    "id": "stop",
+    "mot": "stop",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/stop.svg"
+  },
+  {
+    "id": "probleme",
+    "mot": "problème",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/probleme.svg"
+  },
+  {
+    "id": "mes_infos",
+    "mot": "mes informations",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/mes_infos.svg"
+  },
+  {
+    "id": "secret",
+    "mot": "je ne peux pas donner ça",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/secret.svg"
+  },
+  {
+    "id": "aide_communication",
+    "mot": "aide à la communication",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/aide_communication.svg"
+  },
+  {
+    "id": "ne_parle_pas",
+    "mot": "je ne peux pas parler",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ne_parle_pas.svg"
+  },
+  {
+    "id": "parler",
+    "mot": "parler",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/parler.svg"
+  },
+  {
+    "id": "ecouter",
+    "mot": "écouter",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ecouter.svg"
+  },
+  {
+    "id": "demander",
+    "mot": "demander",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/demander.svg"
+  },
+  {
+    "id": "repondre",
+    "mot": "répondre",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/repondre.svg"
+  },
+  {
+    "id": "vouloir",
+    "mot": "vouloir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/vouloir.svg"
+  },
+  {
+    "id": "penser",
+    "mot": "penser",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/penser.svg"
+  },
+  {
+    "id": "regarder",
+    "mot": "regarder, vérifier",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/regarder.svg"
+  },
+  {
+    "id": "montrer",
+    "mot": "montrer, expliquer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/montrer.svg"
+  },
+  {
+    "id": "ecrire",
+    "mot": "écrire",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ecrire.svg"
+  },
+  {
+    "id": "lire",
+    "mot": "lire",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/lire.svg"
+  },
+  {
+    "id": "signer",
+    "mot": "signer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/signer.svg"
+  },
+  {
+    "id": "envoyer",
+    "mot": "envoyer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/envoyer.svg"
+  },
+  {
+    "id": "recevoir",
+    "mot": "recevoir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/recevoir.svg"
+  },
+  {
+    "id": "donner",
+    "mot": "donner",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/donner.svg"
+  },
+  {
+    "id": "prendre",
+    "mot": "prendre",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/prendre.svg"
+  },
+  {
+    "id": "venir",
+    "mot": "venir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/venir.svg"
+  },
+  {
+    "id": "aller",
+    "mot": "aller",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/aller.svg"
+  },
+  {
+    "id": "visiter",
+    "mot": "rendre visite",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/visiter.svg"
+  },
+  {
+    "id": "trouver",
+    "mot": "trouver",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/trouver.svg"
+  },
+  {
+    "id": "perdu",
+    "mot": "perdu",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/perdu.svg"
+  },
+  {
+    "id": "changer",
+    "mot": "changer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/changer.svg"
+  },
+  {
+    "id": "commencer",
+    "mot": "commencer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/commencer.svg"
+  },
+  {
+    "id": "finir",
+    "mot": "finir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/finir.svg"
+  },
+  {
+    "id": "ouvrir",
+    "mot": "ouvrir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ouvrir.svg"
+  },
+  {
+    "id": "fermer",
+    "mot": "fermer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/fermer.svg"
+  },
+  {
+    "id": "allumer",
+    "mot": "allumer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/allumer.svg"
+  },
+  {
+    "id": "eteindre",
+    "mot": "éteindre",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/eteindre.svg"
+  },
+  {
+    "id": "reparer",
+    "mot": "réparer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/reparer.svg"
+  },
+  {
+    "id": "travailler",
+    "mot": "travailler",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/travailler.svg"
+  },
+  {
+    "id": "appeler",
+    "mot": "appeler",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/appeler.svg"
+  },
+  {
+    "id": "envoyer_sms",
+    "mot": "envoyer un SMS",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/envoyer_sms.svg"
+  },
+  {
+    "id": "brancher",
+    "mot": "brancher",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/brancher.svg"
+  },
+  {
+    "id": "acheter",
+    "mot": "acheter",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/acheter.svg"
+  },
+  {
+    "id": "communiquer",
+    "mot": "communiquer",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/communiquer.svg"
+  },
+  {
+    "id": "tourner",
+    "mot": "tourner",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/tourner.svg"
+  },
+  {
+    "id": "moi_femme",
+    "mot": "moi (femme)",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/moi_femme.svg"
+  },
+  {
+    "id": "moi_homme",
+    "mot": "moi (homme)",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/moi_homme.svg"
+  },
+  {
+    "id": "vous",
+    "mot": "vous",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/vous.svg"
+  },
+  {
+    "id": "conseiller",
+    "mot": "conseiller",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/conseiller.svg"
+  },
+  {
+    "id": "technicien",
+    "mot": "technicien",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/technicien.svg"
+  },
+  {
+    "id": "livreur",
+    "mot": "livreur, facteur",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/livreur.svg"
+  },
+  {
+    "id": "famille",
+    "mot": "famille",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/famille.svg"
+  },
+  {
+    "id": "fils",
+    "mot": "fils",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/fils.svg"
+  },
+  {
+    "id": "fille",
+    "mot": "fille",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/fille.svg"
+  },
+  {
+    "id": "personne_agee",
+    "mot": "personne âgée",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/personne_agee.svg"
+  },
+  {
+    "id": "content",
+    "mot": "content",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/content.svg"
+  },
+  {
+    "id": "triste",
+    "mot": "triste",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/triste.svg"
+  },
+  {
+    "id": "en_colere",
+    "mot": "en colère",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/en_colere.svg"
+  },
+  {
+    "id": "inquiet",
+    "mot": "inquiet",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/inquiet.svg"
+  },
+  {
+    "id": "fatigue",
+    "mot": "fatigué",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/fatigue.svg"
+  },
+  {
+    "id": "malade",
+    "mot": "malade",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/malade.svg"
+  },
+  {
+    "id": "portable",
+    "mot": "téléphone portable",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/portable.svg"
+  },
+  {
+    "id": "fixe",
+    "mot": "téléphone fixe",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/fixe.svg"
+  },
+  {
+    "id": "numero",
+    "mot": "numéro de téléphone",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/numero.svg"
+  },
+  {
+    "id": "sms",
+    "mot": "SMS",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/sms.svg"
+  },
+  {
+    "id": "sonnerie",
+    "mot": "sonnerie",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/sonnerie.svg"
+  },
+  {
+    "id": "silencieux",
+    "mot": "mode silencieux",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/silencieux.svg"
+  },
+  {
+    "id": "pas_de_telephone",
+    "mot": "téléphone ne marche pas",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/pas_de_telephone.svg"
+  },
+  {
+    "id": "photo",
+    "mot": "photo",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/photo.svg"
+  },
+  {
+    "id": "carte_sim",
+    "mot": "carte SIM",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/carte_sim.svg"
+  },
+  {
+    "id": "reseau",
+    "mot": "réseau, signal",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/reseau.svg"
+  },
+  {
+    "id": "wifi",
+    "mot": "wifi",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/wifi.svg"
+  },
+  {
+    "id": "internet",
+    "mot": "internet",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/internet.svg"
+  },
+  {
+    "id": "ordinateur",
+    "mot": "ordinateur",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ordinateur.svg"
+  },
+  {
+    "id": "email",
+    "mot": "e-mail",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/email.svg"
+  },
+  {
+    "id": "piece_jointe",
+    "mot": "pièce jointe",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/piece_jointe.svg"
+  },
+  {
+    "id": "boite_reception",
+    "mot": "boîte de réception",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/boite_reception.svg"
+  },
+  {
+    "id": "site_web",
+    "mot": "site internet, espace client",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/site_web.svg"
+  },
+  {
+    "id": "electricite",
+    "mot": "courant électrique",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/electricite.svg"
+  },
+  {
+    "id": "cable",
+    "mot": "câble",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/cable.svg"
+  },
+  {
+    "id": "prise_murale",
+    "mot": "prise électrique",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/prise_murale.svg"
+  },
+  {
+    "id": "rallonge",
+    "mot": "rallonge, multiprise",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/rallonge.svg"
+  },
+  {
+    "id": "chargeur",
+    "mot": "chargeur",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/chargeur.svg"
+  },
+  {
+    "id": "batterie",
+    "mot": "batterie",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/batterie.svg"
+  },
+  {
+    "id": "interrupteur",
+    "mot": "bouton marche-arrêt",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/interrupteur.svg"
+  },
+  {
+    "id": "box",
+    "mot": "box internet (à valider)",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/box.svg"
+  },
+  {
+    "id": "parabole",
+    "mot": "antenne, parabole",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/parabole.svg"
+  },
+  {
+    "id": "antenne_tv",
+    "mot": "antenne intérieure",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/antenne_tv.svg"
+  },
+  {
+    "id": "mot_de_passe",
+    "mot": "mot de passe, code",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/mot_de_passe.svg"
+  },
+  {
+    "id": "technologie",
+    "mot": "appareils",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/technologie.svg"
+  },
+  {
+    "id": "telephone_texte",
+    "mot": "téléphone texte",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/telephone_texte.svg"
+  },
+  {
+    "id": "television",
+    "mot": "télévision",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/television.svg"
+  },
+  {
+    "id": "telecommande",
+    "mot": "télécommande",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/telecommande.svg"
+  },
+  {
+    "id": "chaine",
+    "mot": "chaîne",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/chaine.svg"
+  },
+  {
+    "id": "allumer_tv",
+    "mot": "allumer la télé",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/allumer_tv.svg"
+  },
+  {
+    "id": "decodeur",
+    "mot": "décodeur, TV par câble",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/decodeur.svg"
+  },
+  {
+    "id": "ecran",
+    "mot": "écran",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ecran.svg"
+  },
+  {
+    "id": "son",
+    "mot": "son, haut-parleur",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/son.svg"
+  },
+  {
+    "id": "facture",
+    "mot": "facture",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/facture.svg"
+  },
+  {
+    "id": "euro",
+    "mot": "euros",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/euro.svg"
+  },
+  {
+    "id": "argent",
+    "mot": "argent",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/argent.svg"
+  },
+  {
+    "id": "carte_bancaire",
+    "mot": "carte bancaire",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/carte_bancaire.svg"
+  },
+  {
+    "id": "banque",
+    "mot": "banque",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/banque.svg"
+  },
+  {
+    "id": "distributeur",
+    "mot": "distributeur",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/distributeur.svg"
+  },
+  {
+    "id": "terminal",
+    "mot": "terminal de paiement",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/terminal.svg"
+  },
+  {
+    "id": "cheque",
+    "mot": "chèque",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/cheque.svg"
+  },
+  {
+    "id": "porte_monnaie",
+    "mot": "porte-monnaie",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/porte_monnaie.svg"
+  },
+  {
+    "id": "plus_cher",
+    "mot": "plus cher, augmentation",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/plus_cher.svg"
+  },
+  {
+    "id": "contrat",
+    "mot": "contrat, forfait",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/contrat.svg"
+  },
+  {
+    "id": "courrier",
+    "mot": "courrier",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/courrier.svg"
+  },
+  {
+    "id": "enveloppe",
+    "mot": "enveloppe",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/enveloppe.svg"
+  },
+  {
+    "id": "aujourdhui",
+    "mot": "aujourd'hui",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/aujourdhui.svg"
+  },
+  {
+    "id": "demain",
+    "mot": "demain",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/demain.svg"
+  },
+  {
+    "id": "hier",
+    "mot": "hier",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/hier.svg"
+  },
+  {
+    "id": "maintenant",
+    "mot": "maintenant",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/maintenant.svg"
+  },
+  {
+    "id": "plus_tard",
+    "mot": "plus tard",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/plus_tard.svg"
+  },
+  {
+    "id": "matin",
+    "mot": "matin",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/matin.svg"
+  },
+  {
+    "id": "apres_midi",
+    "mot": "après-midi",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/apres_midi.svg"
+  },
+  {
+    "id": "soir",
+    "mot": "soir",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/soir.svg"
+  },
+  {
+    "id": "nuit",
+    "mot": "nuit",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/nuit.svg"
+  },
+  {
+    "id": "jour",
+    "mot": "jour",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/jour.svg"
+  },
+  {
+    "id": "semaine",
+    "mot": "semaine",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/semaine.svg"
+  },
+  {
+    "id": "weekend",
+    "mot": "week-end",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/weekend.svg"
+  },
+  {
+    "id": "semaine_prochaine",
+    "mot": "semaine prochaine",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/semaine_prochaine.svg"
+  },
+  {
+    "id": "calendrier",
+    "mot": "date",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/calendrier.svg"
+  },
+  {
+    "id": "mois",
+    "mot": "mois",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/mois.svg"
+  },
+  {
+    "id": "rendez_vous",
+    "mot": "rendez-vous",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/rendez_vous.svg"
+  },
+  {
+    "id": "heure",
+    "mot": "une heure",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/heure.svg"
+  },
+  {
+    "id": "minute",
+    "mot": "minute",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/minute.svg"
+  },
+  {
+    "id": "horloge",
+    "mot": "heure, horaire",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/horloge.svg"
+  },
+  {
+    "id": "avant",
+    "mot": "avant",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/avant.svg"
+  },
+  {
+    "id": "apres",
+    "mot": "après",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/apres.svg"
+  },
+  {
+    "id": "voyant_rouge",
+    "mot": "rouge",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/voyant_rouge.svg"
+  },
+  {
+    "id": "voyant_vert",
+    "mot": "vert",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/voyant_vert.svg"
+  },
+  {
+    "id": "voyant_orange",
+    "mot": "orange",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/voyant_orange.svg"
+  },
+  {
+    "id": "casse",
+    "mot": "cassé",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/casse.svg"
+  },
+  {
+    "id": "ouvert",
+    "mot": "ouvert",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ouvert.svg"
+  },
+  {
+    "id": "ferme",
+    "mot": "fermé",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ferme.svg"
+  },
+  {
+    "id": "vide",
+    "mot": "vide",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/vide.svg"
+  },
+  {
+    "id": "plein",
+    "mot": "plein",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/plein.svg"
+  },
+  {
+    "id": "rapide",
+    "mot": "rapide",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/rapide.svg"
+  },
+  {
+    "id": "bien",
+    "mot": "bien",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/bien.svg"
+  },
+  {
+    "id": "mal",
+    "mot": "mauvais",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/mal.svg"
+  },
+  {
+    "id": "plus",
+    "mot": "plus",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/plus.svg"
+  },
+  {
+    "id": "assez",
+    "mot": "assez",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/assez.svg"
+  },
+  {
+    "id": "tout",
+    "mot": "tout, chaque",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/tout.svg"
+  },
+  {
+    "id": "quelques",
+    "mot": "quelques",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/quelques.svg"
+  },
+  {
+    "id": "pareil",
+    "mot": "pareil",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/pareil.svg"
+  },
+  {
+    "id": "maison",
+    "mot": "maison, domicile",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/maison.svg"
+  },
+  {
+    "id": "boutique",
+    "mot": "boutique",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/boutique.svg"
+  },
+  {
+    "id": "quoi",
+    "mot": "quoi ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/quoi.svg"
+  },
+  {
+    "id": "ou",
+    "mot": "où ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/ou.svg"
+  },
+  {
+    "id": "quand",
+    "mot": "quand ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/quand.svg"
+  },
+  {
+    "id": "qui",
+    "mot": "qui ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/qui.svg"
+  },
+  {
+    "id": "pourquoi",
+    "mot": "pourquoi ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/pourquoi.svg"
+  },
+  {
+    "id": "comment",
+    "mot": "comment ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/comment.svg"
+  },
+  {
+    "id": "combien",
+    "mot": "combien ?",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/combien.svg"
+  },
+  {
+    "id": "n0",
+    "mot": "zéro",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n0.svg"
+  },
+  {
+    "id": "n1",
+    "mot": "un",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n1.svg"
+  },
+  {
+    "id": "n2",
+    "mot": "deux",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n2.svg"
+  },
+  {
+    "id": "n3",
+    "mot": "trois",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n3.svg"
+  },
+  {
+    "id": "n4",
+    "mot": "quatre",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n4.svg"
+  },
+  {
+    "id": "n5",
+    "mot": "cinq",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n5.svg"
+  },
+  {
+    "id": "n6",
+    "mot": "six",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n6.svg"
+  },
+  {
+    "id": "n7",
+    "mot": "sept",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n7.svg"
+  },
+  {
+    "id": "n8",
+    "mot": "huit",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n8.svg"
+  },
+  {
+    "id": "n9",
+    "mot": "neuf",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n9.svg"
+  },
+  {
+    "id": "n10",
+    "mot": "dix",
+    "fichier": "liste-fermee-pictos/liste-fermee/pictos/n10.svg"
+  }
+]

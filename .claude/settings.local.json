@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv /home/younes/.claire/projects/-home-younes-Documents-Projet-Passerelle/memory/project_context.md /home/younes/.claude/projects/-home-younes-Documents-Projet-Passerelle/memory/project_context.md)",
+      "Bash(rm -rf /home/younes/.claire)",
+      "Bash(node --input-type=module)",
+      "Bash(curl:*)",
+      "Bash(python3 -c ':*)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); d=d[0] if isinstance\\(d,list\\) else d; print\\('ERR:',d['error']['message'] if 'error' in d else 'OK:'+d['choices'][0]['message']['content']\\)\")",
+      "Bash(python3 -m http.server 8000)",
+      "Bash(python3:*)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git -C /home/younes/Documents/Projet/Passerelle branch -M main)",
+      "Bash(git -C /home/younes/Documents/Projet/Passerelle fetch origin)",
+      "Bash(git -C /home/younes/Documents/Projet/Passerelle pull origin main --allow-unrelated-histories)",
+      "Bash(gh auth:*)",
+      "Bash(git -C /home/younes/Documents/Projet/Passerelle config --list)",
+      "Bash(git -C /home/younes/Documents/Projet/Passerelle mv liste-fermee liste-fermee-pictos/liste-fermee)",
+      "Bash(git -C /home/younes/Documents/Projet/Passerelle status)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git clone:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(git commit -m 'Renomme '\\\\''Espace client'\\\\'' en '\\\\''Simulation client'\\\\'':*)",
+      "Bash(git push:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git:*)"
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Banc de test : assistant.js</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; color: #1c2430; }
+  fieldset { border: 1px solid #c9cdd4; border-radius: 8px; margin-bottom: 16px; }
+  label { display: block; margin: 8px 0 4px; font-weight: 600; }
+  input, select { width: 100%; padding: 8px; font-size: 15px; box-sizing: border-box; }
+  button { padding: 10px 14px; margin: 4px 4px 4px 0; font-size: 15px; cursor: pointer; }
+  .reponses button { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; padding: 10px; margin: 4px 0; }
+  .picto-img { width: 48px; height: 48px; object-fit: contain; flex-shrink: 0; }
+  .pictos-phrase { display: flex; gap: 6px; margin: 6px 0; flex-wrap: wrap; }
+  .pictos-phrase img { width: 40px; height: 40px; object-fit: contain; }
+  #log { background: #f4f5f7; padding: 12px; border-radius: 8px; height: 260px; overflow: auto; font-size: 13px; white-space: pre-wrap; }
+  #simplifie { font-size: 22px; font-weight: 700; margin: 8px 0; }
+  .etat { font-style: italic; color: #4a5160; }
+</style>
+</head>
+<body>
+<h1>Banc de test du module IA</h1>
+<p>Page de test pour le dev IA. La vraie interface est faite par le dev interface : elle utilisera le même module de la même façon.</p>
+
+<fieldset>
+  <legend>Réglages (rien n'est enregistré, la clé reste dans cet onglet)</legend>
+  <label for="mode">Mode</label>
+  <select id="mode">
+    <option value="live">live : micro + LLM</option>
+    <option value="scenario">scenario : plan B, réponses écrites d'avance</option>
+  </select>
+  <label for="fournisseur">Fournisseur</label>
+  <select id="fournisseur">
+    <option value="gemini">Gemini</option>
+    <option value="openai">OpenAI</option>
+    <option value="azure">Azure OpenAI</option>
+  </select>
+  <label for="endpoint">Adresse de l'API</label>
+  <input id="endpoint" value="https://generativelanguage.googleapis.com/v1beta/openai/chat/completions">
+  <label for="model">Modèle</label>
+  <input id="model" value="gemini-3.1-flash-lite">
+  <label for="cle">Clé API</label>
+  <input id="cle" type="password" autocomplete="off">
+  <p><button id="demarrer">Démarrer l'appel (annonce + micro)</button><button id="arreter">Raccrocher</button></p>
+</fieldset>
+
+<fieldset>
+  <legend>Tester sans micro</legend>
+  <label for="phrase">Phrase du conseiller</label>
+  <input id="phrase" value="Est-ce que le voyant de votre box est rouge ou est-ce qu'il clignote ?">
+  <p><button id="simuler">Envoyer cette phrase</button></p>
+</fieldset>
+
+<fieldset>
+  <legend>Ce que verrait Martine</legend>
+  <div id="etat" class="etat">En attente.</div>
+  <div id="simplifie"></div>
+  <div id="pictosPhrase"></div>
+  <div class="reponses" id="reponses"></div>
+  <p>
+    <button data-fixe="oui">Oui</button><button data-fixe="non">Non</button>
+    <button data-fixe="attendez">Attendez</button><button data-fixe="repetez">Répétez</button>
+    <button data-fixe="autreChose">Autre chose</button><button data-fixe="mesInfos">Mes informations</button>
+  </p>
+</fieldset>
+
+<h2>Journal des événements</h2>
+<div id="log"></div>
+
+<script type="module">
+
+
+import { createAssistant } from './assistant.js';
+import { CLE_GEMINI } from './config.js';
+
+const $ = (id) => document.getElementById(id);
+$('cle').value = CLE_GEMINI;
+const pictos = await (await fetch('pictos.json')).json();
+let assistant = null;
+let t0 = 0;
+
+function log(evt) {
+  const ms = evt.type === 'propositions' ? `  (${Date.now() - t0} ms)` : '';
+  $('log').textContent += `[${evt.type}]${ms} ${JSON.stringify(evt, null, 0)}\n`;
+  $('log').scrollTop = 1e9;
+}
+
+function afficher(evt) {
+  log(evt);
+  if (evt.type === 'transcription') $('etat').textContent = `Le conseiller dit : « ${evt.texte} »`;
+  if (evt.type === 'reflexion') { t0 = Date.now(); $('etat').textContent = 'Je prépare des réponses…'; }
+  if (evt.type === 'parle') $('etat').textContent = `L'appli dit : « ${evt.texte} »`;
+  if (evt.type === 'ecoute') $('etat').textContent = 'Micro actif, à l’écoute du conseiller.';
+  if (evt.type === 'erreur') $('etat').textContent = `Erreur : ${evt.message}`;
+  if (evt.type === 'propositions') {
+    $('etat').textContent = evt.ouiNon ? 'Question fermée : grands Oui / Non à afficher.' : '';
+    $('simplifie').textContent = evt.simplifie;
+    $('pictosPhrase').innerHTML = '';
+    evt.pictosPhrase.forEach((p) => {
+      const img = document.createElement('img');
+      img.src = p.fichier; img.alt = p.mot; img.title = p.mot; img.className = 'picto-img';
+      img.onerror = () => { img.style.display='none'; };
+      $('pictosPhrase').appendChild(img);
+    });
+    $('pictosPhrase').className = 'pictos-phrase';
+    $('reponses').innerHTML = '';
+    evt.reponses.forEach((r) => {
+      const b = document.createElement('button');
+      r.pictos.forEach((p) => {
+        const img = document.createElement('img');
+        img.src = p.fichier; img.alt = p.mot; img.title = p.mot; img.className = 'picto-img';
+        img.onerror = () => { img.style.display='none'; };
+        b.appendChild(img);
+      });
+      const span = document.createElement('span');
+      span.textContent = r.texte;
+      b.appendChild(span);
+      b.onclick = () => assistant.choisir(r.texte);
+      $('reponses').appendChild(b);
+    });
+  }
+}
+
+function creer() {
+  const fournisseur = $('fournisseur').value;
+  const cle = $('cle').value.trim();
+  assistant = createAssistant({
+    mode: $('mode').value,
+    pictos,
+    llm: {
+      endpoint: $('endpoint').value.trim(),
+      model: $('model').value.trim(),
+      headers: fournisseur === 'azure' ? { 'api-key': cle } : { Authorization: `Bearer ${cle}` },
+      jsonMode: fournisseur !== 'gemini',
+    },
+    profil: { nom: 'Martine Durand', numeroClient: '1234 5678' },
+    onEvent: afficher,
+  });
+}
+
+const defauts = {
+  gemini: ['https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', 'gemini-3.1-flash-lite'],
+  openai: ['https://api.openai.com/v1/chat/completions', 'gpt-4o-mini'],
+  azure: ['https://VOTRE-RESSOURCE.openai.azure.com/openai/deployments/VOTRE-DEPLOIEMENT/chat/completions?api-version=2024-10-21', ''],
+};
+$('fournisseur').onchange = () => { [$('endpoint').value, $('model').value] = defauts[$('fournisseur').value]; };
+
+$('demarrer').onclick = () => { creer(); assistant.demarrer(); };
+$('arreter').onclick = () => assistant && assistant.arreter();
+$('simuler').onclick = () => { if (!assistant) creer(); assistant.simuler($('phrase').value); };
+document.querySelectorAll('[data-fixe]').forEach((b) => {
+  b.onclick = () => {
+    if (!assistant) creer();
+    const f = b.dataset.fixe;
+    if (f === 'oui') assistant.choisir('Oui.');
+    else if (f === 'non') assistant.choisir('Non.');
+    else assistant[f]();
+  };
+});
+</script>
+</body>
+</html>
